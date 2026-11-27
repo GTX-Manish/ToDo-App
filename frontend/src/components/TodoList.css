@@ -1,0 +1,13 @@
+.todo-card {
+    background-color: white;
+    border: 3px solid black;
+    box-shadow: 5px 5px 0 0 black;
+}
+
+.todo-card label{
+    background-color: white;
+}
+
+.title, .date, .cover{
+    background-color: white;
+}

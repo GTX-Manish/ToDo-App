@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+* {
+  background-color: #C4B5FD;
+  font-family: 'Inter';
+}
+
+.head {
+  font-size: 40px;
+  font-weight: bolder;
+  font-family: 'Archivo Black';
+  background-color: #C4B5FD;
+  margin-top: 30px;
+  margin-left: 55px;
+}

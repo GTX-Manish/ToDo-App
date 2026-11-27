@@ -1,0 +1,71 @@
+.nav {
+    font-size: 25px;
+    background-color: rgb(255, 255, 255);
+    width: 90%;
+    margin-top: 30px;
+    margin-left: 3.5%;
+    height: 80px;
+    border: 3px solid black;
+    box-shadow: 5px 5px 0px 0px black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 18px;
+}
+
+.clicks {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px
+}
+
+.header {
+    font-family: system-ui, sans-serif;
+    font-weight:bolder;
+    background-color: white;
+    border: 0px ;
+}
+
+.tasks {
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border: 3px solid black;
+}
+
+.today {
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border: 3px solid black;
+}
+
+.completed {
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border: 3px solid black;
+}
+
+.add {
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: rgb(105, 255, 142);
+    padding: 10px;
+    border: 3px solid black;
+    box-shadow: 3px 3px 0px 0px black;
+}
+
+.tasks:hover, .today:hover,  .completed:hover{
+    background-color: rgb(251, 153, 207);
+    
+}
+
+.add:hover {
+    background-color: rgb(67, 214, 101);
+}

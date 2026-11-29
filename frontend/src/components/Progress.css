@@ -1,0 +1,27 @@
+
+.progress-card {
+    background-color: #ffffff;
+    border: 3px solid black;
+    box-shadow: 5px 5px 0 0 black;
+}
+
+.progress-title {
+    background-color: white;
+    color: #000000;
+}
+
+.progress-track {
+    border: 3px solid black;
+    background-color: #ffffff;
+}
+
+.progress-fill {
+    box-shadow: 2px 0 0 0 black;
+    background-color: #ff94d4;
+    transition: width 0.5s ease-in-out;
+}
+
+.progress-text {
+    background-color: white;
+    color: #000000;
+}

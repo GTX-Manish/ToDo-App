@@ -3,7 +3,7 @@
     background-color: rgb(255, 255, 255);
     width: 90%;
     margin-top: 30px;
-    margin-left: 3.5%;
+    margin-left: 5%;
     height: 80px;
     border: 3px solid black;
     box-shadow: 5px 5px 0px 0px black;
@@ -62,10 +62,14 @@
 }
 
 .tasks:hover, .today:hover,  .completed:hover{
-    background-color: rgb(251, 153, 207);
+    background-color: rgb(95, 178, 255);
     
 }
 
+.active {
+    background-color: rgb(255, 129, 198);
+}
+
 .add:hover {
-    background-color: rgb(67, 214, 101);
+    background-color: rgb(244, 254, 99);
 }

@@ -5,7 +5,12 @@ import mongoose from 'mongoose'
 const app = express()
 const PORT = 3002
 
-await mongoose.connect('mongodb://172.20.128.1:27017/todo')
+try {
+    await mongoose.connect('mongodb://172.20.128.1:27017/todo')
+}
+catch (e) {
+    console.log("Couln't connect to the DB: ", e)
+}
 
 const taskSchema = new mongoose.Schema({
     title: {type: String, required: true, trim: true},
@@ -70,6 +75,35 @@ app.post('/tasks/upload', async (req, res) => {
         return res.status(500).json({success: false, message: "Failed to save task"})
     }
     
+})
+
+app.patch('/task/:id', async (req, res) => {
+    const id = parseInt(req.params.id)
+
+    try {
+        const data = await Task.findOne({id: id})
+        if(!data) return res.status(404).json({
+            success: false,
+            message: "Could not find the task, please refresh the page"
+        })
+
+        data.completed = req.body.completed;
+
+        await data.save()
+
+        return res.status(201).json({
+            success: true,
+            message: "Task updated successfully",
+            task: data
+        })
+    }
+    catch (e) {
+        return res.status(404).json({
+            success: false,
+            message: "Invalid task, please refresh the page"
+        })
+    }
+
 })
 
 app.listen(PORT);

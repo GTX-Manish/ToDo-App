@@ -4,10 +4,12 @@ import axios from 'axios'
 
 const TaskAdder = ({onTaskAdding}) => {
     const [task, setTask] = useState('');
+    const [isActive, setIsActive] = useState(false);
     // const [tasks, setTasks] = useState([]);
     const API_URL = 'http://localhost:3002/task'
 
     const handleAdd = async () => {
+
         if (task.trim() === "") return;
 
         const newTask = {
@@ -24,15 +26,16 @@ const TaskAdder = ({onTaskAdding}) => {
             body: JSON.stringify(newTask)
         });
 
+        setTask('')
         onTaskAdding();
 
         // setTasks(prevTasks => [...prevTasks, newTask])
     }
 
     return (
-        <div className='adder mt-10 ml-13.5'>
-            <input onChange={(e) => { setTask(e.target.value) }} placeholder='Type your ask here...' className='inp-txt mt-3' type="text" name='task' value={task.title} />
-            <button className="add-btn mt-3" onClick={handleAdd}>ADD</button>
+        <div className='adder mt-10 ml-20'>
+            <input onChange={(e) => { setTask(e.target.value) }} placeholder='Type your ask here...' className='inp-txt mt-3' type="text" name='task' value={task} />
+            <button className='add-btn mt-3' onClick={handleAdd}>ADD</button>
         </div>
     )
 }

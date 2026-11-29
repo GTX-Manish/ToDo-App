@@ -11,5 +11,11 @@
   font-family: 'Archivo Black';
   background-color: #C4B5FD;
   margin-top: 30px;
-  margin-left: 55px;
+  margin-left: 5%;
+}
+
+.footer-divider {
+    border: none;
+    height: 1px;
+    background-color: black;
 }
